@@ -1,0 +1,137 @@
+apiVersion: v1
+items:
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: RoleBinding
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"labels":{"app.kubernetes.io/component":"application-controller","app.kubernetes.io/name":"argocd-application-controller","app.kubernetes.io/part-of":"argocd"},"name":"argocd-application-controller","namespace":"argocd"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"argocd-application-controller"},"subjects":[{"kind":"ServiceAccount","name":"argocd-application-controller"}]}
+    creationTimestamp: "2026-04-29T17:36:59Z"
+    labels:
+      app.kubernetes.io/component: application-controller
+      app.kubernetes.io/name: argocd-application-controller
+      app.kubernetes.io/part-of: argocd
+    name: argocd-application-controller
+    namespace: argocd
+    resourceVersion: "1296"
+    uid: 3d7750d6-77d5-48a4-9979-732152047d9e
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: Role
+    name: argocd-application-controller
+  subjects:
+  - kind: ServiceAccount
+    name: argocd-application-controller
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: RoleBinding
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"labels":{"app.kubernetes.io/component":"applicationset-controller","app.kubernetes.io/name":"argocd-applicationset-controller","app.kubernetes.io/part-of":"argocd"},"name":"argocd-applicationset-controller","namespace":"argocd"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"argocd-applicationset-controller"},"subjects":[{"kind":"ServiceAccount","name":"argocd-applicationset-controller"}]}
+    creationTimestamp: "2026-04-29T17:36:59Z"
+    labels:
+      app.kubernetes.io/component: applicationset-controller
+      app.kubernetes.io/name: argocd-applicationset-controller
+      app.kubernetes.io/part-of: argocd
+    name: argocd-applicationset-controller
+    namespace: argocd
+    resourceVersion: "1297"
+    uid: 8a2beaa5-5fdb-40ed-be58-2993a692fae1
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: Role
+    name: argocd-applicationset-controller
+  subjects:
+  - kind: ServiceAccount
+    name: argocd-applicationset-controller
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: RoleBinding
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"labels":{"app.kubernetes.io/component":"dex-server","app.kubernetes.io/name":"argocd-dex-server","app.kubernetes.io/part-of":"argocd"},"name":"argocd-dex-server","namespace":"argocd"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"argocd-dex-server"},"subjects":[{"kind":"ServiceAccount","name":"argocd-dex-server"}]}
+    creationTimestamp: "2026-04-29T17:36:59Z"
+    labels:
+      app.kubernetes.io/component: dex-server
+      app.kubernetes.io/name: argocd-dex-server
+      app.kubernetes.io/part-of: argocd
+    name: argocd-dex-server
+    namespace: argocd
+    resourceVersion: "1298"
+    uid: 7fcb8b0b-74ea-4af4-bea7-3f6a01e1bf40
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: Role
+    name: argocd-dex-server
+  subjects:
+  - kind: ServiceAccount
+    name: argocd-dex-server
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: RoleBinding
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"labels":{"app.kubernetes.io/component":"notifications-controller","app.kubernetes.io/name":"argocd-notifications-controller","app.kubernetes.io/part-of":"argocd"},"name":"argocd-notifications-controller","namespace":"argocd"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"argocd-notifications-controller"},"subjects":[{"kind":"ServiceAccount","name":"argocd-notifications-controller"}]}
+    creationTimestamp: "2026-04-29T17:36:59Z"
+    labels:
+      app.kubernetes.io/component: notifications-controller
+      app.kubernetes.io/name: argocd-notifications-controller
+      app.kubernetes.io/part-of: argocd
+    name: argocd-notifications-controller
+    namespace: argocd
+    resourceVersion: "1299"
+    uid: 82dbf877-289b-41ec-9094-917be2120ec1
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: Role
+    name: argocd-notifications-controller
+  subjects:
+  - kind: ServiceAccount
+    name: argocd-notifications-controller
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: RoleBinding
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"labels":{"app.kubernetes.io/component":"redis","app.kubernetes.io/name":"argocd-redis","app.kubernetes.io/part-of":"argocd"},"name":"argocd-redis","namespace":"argocd"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"argocd-redis"},"subjects":[{"kind":"ServiceAccount","name":"argocd-redis"}]}
+    creationTimestamp: "2026-04-29T17:36:59Z"
+    labels:
+      app.kubernetes.io/component: redis
+      app.kubernetes.io/name: argocd-redis
+      app.kubernetes.io/part-of: argocd
+    name: argocd-redis
+    namespace: argocd
+    resourceVersion: "1300"
+    uid: 1e455faf-0f21-4c98-bb6b-69971083d5d4
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: Role
+    name: argocd-redis
+  subjects:
+  - kind: ServiceAccount
+    name: argocd-redis
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: RoleBinding
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"labels":{"app.kubernetes.io/component":"server","app.kubernetes.io/name":"argocd-server","app.kubernetes.io/part-of":"argocd"},"name":"argocd-server","namespace":"argocd"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"argocd-server"},"subjects":[{"kind":"ServiceAccount","name":"argocd-server"}]}
+    creationTimestamp: "2026-04-29T17:36:59Z"
+    labels:
+      app.kubernetes.io/component: server
+      app.kubernetes.io/name: argocd-server
+      app.kubernetes.io/part-of: argocd
+    name: argocd-server
+    namespace: argocd
+    resourceVersion: "1301"
+    uid: 1cefdcc9-ee69-47ad-a8a7-37dd4f536880
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: Role
+    name: argocd-server
+  subjects:
+  - kind: ServiceAccount
+    name: argocd-server
+kind: List
+metadata:
+  resourceVersion: ""
