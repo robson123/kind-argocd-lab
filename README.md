@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # Laboratório Kind com ArgoCD, Prometheus e Grafana
 
 Infraestrutura como código para um laboratório Kubernetes local usando Kind, gerenciado pelo ArgoCD e monitorado com Prometheus/Grafana.
